@@ -1,0 +1,11 @@
+{
+  "name": "decky-webdav",
+  "version": "1.3.0-webdav",
+  "author": "decky-webdav (fork of jmac1990cn/decky-nutstore)",
+  "flags": [],
+  "publish": {
+    "tags": ["backup", "cloud", "rclone", "nutstore", "webdav", "steam-deck"],
+    "description": "Sync Steam Deck game saves to any standard WebDAV server (NAS, self-hosted, Nutstore, TeraCloud, ...) — a fork of decky-nutstore.",
+    "image": "https://opengraph.githubassets.com/0/jmac1990cn/decky-nutstore"
+  }
+}
